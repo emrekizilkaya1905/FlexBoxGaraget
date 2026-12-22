@@ -5,4 +5,30 @@
 
 .garage-floor {
     display: flex; /* Arrange the parking spots in a row. */
+    flex-wrap: wrap; /* Move spots to the next row when they no longer fit. */
+    gap: 16px; /* Keep equal spacing between rows and columns. */
+}
+
+.parking-spot {
+    flex: 0 1 160px; /* Start each spot at 160px and allow it to shrink if needed. */
+    height: 110px; /* Give each spot room for vertical centering. */
+    display: flex; /* Make each spot a flex container. */
+    justify-content: center; /* Center the car horizontally. */
+    align-items: center; /* Center the car vertically. */
+    box-sizing: border-box; /* Keep the border inside the spot dimensions. */
+    border: 2px solid white; /* Draw the parking lines. */
+    border-radius: 8px; /* Round the corners. */
+    background-color: #152d4d; /* Add a lighter navy background. */
+}
+
+body {
+    background-color: #081a33; /* Set the page background to dark navy. */
+}
+
+.garage-container h1 {
+    color: white; /* Make the garage title white. */
+}
+
+.car {
+    font-size: 36px; /* Make the car icons easier to see. */
 }
