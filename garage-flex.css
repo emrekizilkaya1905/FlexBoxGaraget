@@ -1,4 +1,8 @@
 .garage-container {
-    max-width: 800px;
-    margin: 0 auto;
+    max-width: 800px; /* Limit the garage width to 800 pixels. */
+    margin: 0 auto; /* Center the garage horizontally. */
+}
+
+.garage-floor {
+    display: flex; /* Arrange the parking spots in a row. */
 }
