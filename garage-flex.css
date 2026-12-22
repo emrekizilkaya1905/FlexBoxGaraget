@@ -6,6 +6,7 @@
 .garage-floor {
     display: flex; /* Arrange the parking spots in a row. */
     flex-wrap: wrap; /* Move spots to the next row when they no longer fit. */
+    justify-content: center; /* Split extra space evenly on both sides of each row. */
     gap: 16px; /* Keep equal spacing between rows and columns. */
 }
 
@@ -26,6 +27,8 @@ body {
 }
 
 .garage-container h1 {
+    text-align: center; /* Center the heading above the parking spots. */
+    overflow-wrap: anywhere; /* Keep long words inside narrow screens. */
     color: white; /* Make the garage title white. */
 }
 
